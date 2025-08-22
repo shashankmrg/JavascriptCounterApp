@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.allNumbers {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  width: 500px;
+  height: 400px;
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 40px;
+}
+
+.allNumbers button {
+  margin: 10px;
+  padding: 10px;
+  width: 150px;
+  font-size: 22px;
+  border-radius: 5px;
+}
+
+.allNumbers p {
+  margin-top: 20px;
+  font-size: 25px;
+}
